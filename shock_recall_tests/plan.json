@@ -1,0 +1,11 @@
+{
+ "frozen": "v3 sum20 and base. No feature changes, no fitting to 2023-26 results.",
+ "primary": "csi1000",
+ "replication": "outside1 (SHA256 ticker mod 5 = 1, excluding current CSI300/500/1000 members each day)",
+ "additional": ["csi300","csi500","outside0"],
+ "evaluation": ["2023-01-01","2026-12-16"],
+ "target": "close(t+2)/close(t+1)-1. All trading scores with a valid close at t are kept even when a future label is unavailable.",
+ "independence": "Fit two LightGBMs on 2016-20 CSI1000 Alpha158 to explain daily percentile ranks of v3 and returns. Select the association sign in 2021-22. Evaluate out-of-training daily residual correlation, five paired frozen Rank IC deltas, and within-date permutation.",
+ "portfolio": "TopkDropout 50, drop 5, next close, 100 million CNY, 5 paired seeds in primary and replication. Secondary pools use the ensemble of 5 models. Fixed 0.05% buy 0.15% sell minimum 5 CNY, 9.5% adjusted move proxy. Stress +10 bps per traded side.",
+ "inference": "Paired mean differences across seeds by date. 20 session circular block bootstrap x5000. Individual 95% intervals, no adjustment for multiple comparisons."
+}

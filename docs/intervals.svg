@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="337" viewBox="0 0 910 337" role="img">
+<title>Change in simulated annualized net return, percentage points</title>
+<desc>All five paired 95% intervals include zero. Points compare adding ShockRecall with Alpha158 alone.</desc>
+<rect width="910" height="337" rx="12" fill="#f6f8fa"/>
+<g font-family="Arial, sans-serif" font-size="15" fill="#142e43">
+<text x="24" y="34" font-size="20" font-weight="700">Change in annualized net return</text>
+<text x="24" y="57" fill="#475b71">Simulated portfolios · ShockRecall + Alpha158 minus Alpha158 · percentage points</text>
+<text x="646" y="88" font-weight="bold">Estimate [95% interval]</text>
+<path d="M146 96 V292" stroke="#d7e0e8"/>
+<text x="146" y="315" text-anchor="middle" fill="#475b71">-10</text>
+<path d="M206 96 V292" stroke="#d7e0e8"/>
+<text x="206" y="315" text-anchor="middle" fill="#475b71">-8</text>
+<path d="M266 96 V292" stroke="#d7e0e8"/>
+<text x="266" y="315" text-anchor="middle" fill="#475b71">-6</text>
+<path d="M326 96 V292" stroke="#d7e0e8"/>
+<text x="326" y="315" text-anchor="middle" fill="#475b71">-4</text>
+<path d="M386 96 V292" stroke="#d7e0e8"/>
+<text x="386" y="315" text-anchor="middle" fill="#475b71">-2</text>
+<path d="M446 96 V292" stroke="#50677d"/>
+<text x="446" y="315" text-anchor="middle" fill="#475b71">0</text>
+<path d="M506 96 V292" stroke="#d7e0e8"/>
+<text x="506" y="315" text-anchor="middle" fill="#475b71">2</text>
+<path d="M566 96 V292" stroke="#d7e0e8"/>
+<text x="566" y="315" text-anchor="middle" fill="#475b71">4</text>
+<path d="M626 96 V292" stroke="#d7e0e8"/>
+<text x="626" y="315" text-anchor="middle" fill="#475b71">6</text>
+<text x="24" y="119" font-weight="bold">CSI 1000</text>
+<path d="M409.98 114 H543.11" stroke="#006c69" stroke-width="4" stroke-linecap="round"/>
+<circle cx="474.20" cy="114" r="6" fill="#006c69" stroke="white" stroke-width="1.5"/>
+<text x="646" y="119" font-family="monospace">+0.94  [-1.20, +3.24]</text>
+<text x="24" y="159" font-weight="bold">Outside 1</text>
+<path d="M305.30 154 H564.79" stroke="#006c69" stroke-width="4" stroke-linecap="round"/>
+<circle cx="438.79" cy="154" r="6" fill="#006c69" stroke="white" stroke-width="1.5"/>
+<text x="646" y="159" font-family="monospace">-0.24  [-4.69, +3.96]</text>
+<text x="24" y="199" font-weight="bold">CSI 300</text>
+<path d="M378.08 194 H573.31" stroke="#355d90" stroke-width="4" stroke-linecap="round"/>
+<circle cx="470.29" cy="194" r="6" fill="#355d90" stroke="white" stroke-width="1.5"/>
+<text x="646" y="199" font-family="monospace">+0.81  [-2.26, +4.24]</text>
+<text x="24" y="239" font-weight="bold">CSI 500</text>
+<path d="M362.96 234 H584.93" stroke="#355d90" stroke-width="4" stroke-linecap="round"/>
+<circle cx="473.24" cy="234" r="6" fill="#355d90" stroke="white" stroke-width="1.5"/>
+<text x="646" y="239" font-family="monospace">+0.91  [-2.77, +4.63]</text>
+<text x="24" y="279" font-weight="bold">Outside 0</text>
+<path d="M148.42 274 H607.95" stroke="#355d90" stroke-width="4" stroke-linecap="round"/>
+<circle cx="387.15" cy="274" r="6" fill="#355d90" stroke="white" stroke-width="1.5"/>
+<text x="646" y="279" font-family="monospace">-1.96  [-9.92, +5.40]</text>
+</g>
+</svg>

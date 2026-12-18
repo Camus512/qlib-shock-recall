@@ -1,0 +1,19 @@
+{
+  "coefficient": -0.004022914043299535,
+  "validation_residual": -0.0033531098501686247,
+  "validation_n": 478005,
+  "params": {
+    "objective": "regression",
+    "num_leaves": 63,
+    "max_depth": 8,
+    "min_data_in_leaf": 500,
+    "learning_rate": 0.075,
+    "lambda_l2": 100,
+    "max_bin": 127,
+    "deterministic": true,
+    "force_col_wise": true,
+    "seed": 81,
+    "num_threads": 4,
+    "verbosity": -1
+  }
+}

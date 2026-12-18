@@ -1,0 +1,14 @@
+{
+ "universe": "csi1000",
+ "train": ["2016-01-01","2020-12-31"],
+ "validation": ["2021-01-01","2022-12-31"],
+ "evaluation": ["2023-01-01","2026-12-16"],
+ "transfer": ["csi300","csi500","nonmember"],
+ "selection": "Highest five-seed mean validation daily Rank IC among sum5, split5, sum20, split20. Ties in that order. Report if v2 or no operator does better.",
+ "comparison": ["base","v2","chosen","cue_only","history_only"],
+ "fixed": "40 rounds, full column sampling, paired row subsampling with 5 seeds, per-day standardized training labels and no tuning on test years",
+ "notes": "Explore loss in two sessions instead of net loss over a week. Cue and historical windows disjoint. Historical decay half-life 60, length 250 bars, at least 150. Each session is normalized using same historical joint absolute move. Same weights and masks for all groups.",
+ "extra": "Tickers selected with SHA256(code) mod 5 == 0, A shares of Shanghai and Shenzhen, excluding the three index pools on each date. Never use for selection.",
+ "seeds":[0,1,2,3,4],
+ "rounds":40
+}

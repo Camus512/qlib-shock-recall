@@ -1,0 +1,68 @@
+[
+  {
+    "pool": "learn",
+    "rows": 1161010,
+    "codes": 1820,
+    "sessions": 1216,
+    "first": "2016-01-04",
+    "last": "2020-12-29",
+    "last_label": "2020-12-31",
+    "expression_rows": 16223,
+    "max_absolute_error": 0.0
+  },
+  {
+    "pool": "valid",
+    "rows": 482185,
+    "codes": 1305,
+    "sessions": 483,
+    "first": "2021-01-04",
+    "last": "2022-12-28",
+    "last_label": "2022-12-30",
+    "expression_rows": 8798,
+    "max_absolute_error": 0.0
+  },
+  {
+    "pool": "csi1000",
+    "rows": 954740,
+    "codes": 1735,
+    "sessions": 956,
+    "first": "2023-01-03",
+    "last": "2026-12-14",
+    "last_label": "2026-12-16",
+    "expression_rows": 12689,
+    "max_absolute_error": 0.0
+  },
+  {
+    "pool": "csi300",
+    "rows": 286364,
+    "codes": 415,
+    "sessions": 956,
+    "first": "2023-01-03",
+    "last": "2026-12-14",
+    "last_label": "2026-12-16",
+    "expression_rows": 20189,
+    "max_absolute_error": 0.0
+  },
+  {
+    "pool": "csi500",
+    "rows": 476866,
+    "codes": 852,
+    "sessions": 956,
+    "first": "2023-01-03",
+    "last": "2026-12-14",
+    "last_label": "2026-12-16",
+    "expression_rows": 11415,
+    "max_absolute_error": 0.0
+  },
+  {
+    "pool": "nonmember",
+    "rows": 631674,
+    "codes": 841,
+    "sessions": 956,
+    "first": "2023-01-03",
+    "last": "2026-12-14",
+    "last_label": "2026-12-16",
+    "expression_rows": 17483,
+    "max_absolute_error": 0.0
+  }
+]

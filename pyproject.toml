@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qlib-shock-recall"
+version = "0.3.0"
+description = "A Qlib expression for recurring overnight and intraday losses"
+readme = "README.md"
+authors = [{name = "Camus512"}]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "pandas>=2,<3", "pyqlib==0.9.7"]
+
+[project.urls]
+Repository = "https://github.com/Camus512/qlib-shock-recall"
+Issues = "https://github.com/Camus512/qlib-shock-recall/issues"
+
+[tool.setuptools]
+package-dir = {"" = "shock_recall_v3"}
+py-modules = ["shock_recall"]
+packages = []
